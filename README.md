@@ -1,174 +1,50 @@
+![Nicola Mastromarino — AI Engineer | Applied AI & Cloud Systems](docs/assets/cover.png)
+
 # Nicola Mastromarino
-### AI Engineer · GenAI / LLMOps · Cloud Architect
 
-> *Building production-grade AI systems — from LLM fine-tuning and RAG pipelines to cloud-native deployment.*
+**AI Engineer | Applied AI & Cloud Systems**
 
----
+AI Engineer at **Machine Learning Reply**, previously Cloud Consultant at **Nimbus Reply**. I design and build applied AI systems and cloud-native architectures, combining retrieval-grounded generation, agentic tooling, and infrastructure security.
 
-## 🧠 Who I Am
-
-```python
-class AIEngineer:
-    def __init__(self):
-        self.name        = "Nicola Mastromarino"
-        self.role        = "AI Engineer @ Machine Learning Reply"
-        self.focus       = ["GenAI Systems", "LLMOps", "RAG Pipelines", "LLM Fine-tuning"]
-        self.stack       = ["BioMistral", "QLoRA", "FAISS", "HuggingFace",
-                            "GCP", "AWS", "Docker", "Python"]
-        self.research    = "Medical RAG QA on MIMIC-III — hybrid retrieval + QLoRA fine-tuning"
-        self.education   = {
-            "MSc"          : "Computer Science – AI Curriculum @ UniBa (in corso)",
-            "short_master" : "Generative AI: dalla teoria alla pratica @ UniBa ✅ (2026)",
-            "BSc"          : "Informatica @ UniBa (2024)"
-        }
-```
+[Portfolio](https://nicolam99.github.io/) · [LinkedIn](https://www.linkedin.com/in/nicola-mastromarino-3a3b74189/) · [Email](mailto:nickmastromarino54@gmail.com)
 
 ---
 
-## ⚡ Core Expertise
+## Core Areas
 
-### 🔬 GenAI & LLMOps
-<p>
-  <img src="https://img.shields.io/badge/RAG_Pipelines-121212?style=for-the-badge&logo=openai&logoColor=white"/>
-  <img src="https://img.shields.io/badge/QLoRA_Fine--tuning-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
-  <img src="https://img.shields.io/badge/FAISS-0055A4?style=for-the-badge&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Hybrid_Retrieval-2D2D2D?style=for-the-badge&logoColor=white"/>
-  <img src="https://img.shields.io/badge/LLMOps-6B21A8?style=for-the-badge&logoColor=white"/>
-</p>
-
-### 🤖 ML & Deep Learning
-<p>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OpenCV-27338e?style=for-the-badge&logo=OpenCV&logoColor=white"/>
-</p>
-
-### ☁️ Cloud & DevSecOps
-<p>
-  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Amazon_AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white"/>
-  <img src="https://img.shields.io/badge/IaC-623CE4?style=for-the-badge&logo=terraform&logoColor=white"/>
-</p>
-
-### 💻 Languages
-<p>
-  <img src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-005C84?style=for-the-badge&logo=mysql&logoColor=white"/>
-</p>
+- **Retrieval-Augmented Generation & GraphRAG:** Hybrid lexical/dense retrieval, Reciprocal Rank Fusion, knowledge-graph subgraph grounding, and explicit abstention mechanisms.
+- **Agentic AI & Model Context Protocol (MCP):** Deterministic tool contracts, schema-validated MCP servers, and multi-agent workflow orchestration (Google ADK, Python).
+- **LLMOps & Evaluation:** Parameter-efficient fine-tuning (4-bit QLoRA), reproducible evaluation pipelines, and failure/hallucination analysis.
+- **Cloud-Native Systems & AI Security:** Google Cloud, AWS, FastAPI microservices, Docker, Terraform policy enforcement, least-privilege IAM/RBAC, and secret redaction.
 
 ---
 
-## 🚀 Featured Projects
+## Featured Repositories
 
-### 🏥 Medical RAG Question Answering System *(2025–2026)*
-**Short Master Final Project — Clinical Decision Support on MIMIC-III**
-
-A full end-to-end GenAI pipeline for clinical QA on unstructured ICU notes, designed for on-premises, compliance-aware deployment.
-
-| Component | Details |
-|---|---|
-| **Retrieval** | Hybrid BM25 + S-PubMedBERT dense retrieval with RRF fusion |
-| **Router** | Adaptive Query Router — dynamic sparse/dense switching |
-| **LLM** | BioMistral-7B fine-tuned via QLoRA (~21M params, 2×T4) |
-| **Abstention** | Explicit NO_ANSWER mechanism — hallucination ↓ 40% |
-| **Results** | Token F1 +190% · No-Answer Accuracy +112% vs. baseline |
-| **Compliance** | EU AI Act aware · mandatory human-in-the-loop |
-
-`BioMistral` `QLoRA` `FAISS` `BM25` `S-PubMedBERT` `HuggingFace` `Python` `MIMIC-III`
+| Repository | Domain | Technical Scope |
+| :--- | :--- | :--- |
+| [**Medical RAG QA**](https://github.com/NicolaM99/medical-rag-qa) | RAG · Biomedical NLP | Research prototype over ~100K MIMIC-III clinical notes combining BM25 + PubMedBERT/FAISS retrieval, RRF, and 4-bit QLoRA fine-tuning of BioMistral-7B (`Token F1 0.261` vs. `0.090` baseline; `No-Answer Accuracy 51.4%`). |
+| [**FactKG — GraphRAG**](https://github.com/NicolaM99/factkg-graphrag) | GraphRAG · Fact Verification | Knowledge-graph-grounded claim verification over DBpedia 2015 (`9.9M` nodes) using 1-hop subgraph retrieval and 4-bit Llama-3 8B Instruct (`73.50%` accuracy across `9,041` FactKG claims). |
+| [**TF Guard MCP**](https://github.com/NicolaM99/tf-guard-mcp) | Agentic AI · Cloud Security | Read-only Python MCP server (`v0.1.0`, Beta) providing deterministic Terraform drift inspection, static security policy auditing (`8` cloud rules), sensitive output redaction, and isolated sandbox patch validation. |
+| [**Clinical Text Engine**](https://github.com/NicolaM99/clinical-text-de-identification-normalization-engine) | Cloud-Native NLP · FastAPI | Lightweight rule-based FastAPI service for pattern redaction, clinical shorthand expansion (`27` canonical terms), and boundary-aware text chunking with Docker and AWS Lambda (`Mangum`) packaging. |
+| [**Facial Expression Recognition**](https://github.com/NicolaM99/Facial-Expression-Recognition-for-Social-Robot-Interaction) | Computer Vision · HRI | Undergraduate thesis archive evaluating Residual Masking Networks on AffectNet (`57.2%` 7-class accuracy, $\kappa = 0.501$) alongside a systematic PICO/SPIDER literature review for social robotics. |
+| [**Engineering Portfolio**](https://github.com/NicolaM99/NicolaM99.github.io) | Web · GitHub Pages | Source repository for [nicolam99.github.io](https://nicolam99.github.io/), featuring interactive architecture blueprints, project documentation, and machine-readable metadata ([`llms.txt`](https://nicolam99.github.io/llms.txt)). |
 
 ---
 
-### 🤖 Computer Vision for Social Robotics *(BSc Thesis — 2024)*
-Real-time Facial Expression Recognition (FER) deployed on social robot platforms.
-- Deep learning pipeline with OpenCV + TensorFlow/PyTorch
-- Algorithmic bias analysis and AI ethics assessment in uncontrolled real-world environments
+## Experience & Education
 
-`Python` `OpenCV` `TensorFlow` `PyTorch`
-
----
-
-### ❤️ Heart Disease Prediction System *(2024)*
-ML system for cardiovascular risk prediction with 85%+ accuracy.
-- Ensemble of Random Forest, XGBoost, Naive Bayes, k-NN
-- Advanced feature engineering and class imbalance handling
-
-`Python` `scikit-learn` `XGBoost`
+- **AI Engineer** — *Machine Learning Reply* (`Sep 2026 – Present`): Enterprise GenAI platforms, LLM document agents, and deployment governance.
+- **Cloud Consultant** — *Nimbus Reply* (`Apr 2025 – Sep 2026`): Multi-cloud Python automation (Morpheus API), cross-platform data reconciliation, RBAC/secret auditing, and DevSecOps CI/CD pipelines.
+- **Education** — *University of Bari Aldo Moro*:
+  - MSc in Computer Science — Artificial Intelligence curriculum *(in progress)*
+  - Short Master in Generative AI *(2025–2026)*
+  - BSc in Computer Science *(2021–2024)*
 
 ---
 
-### ⚔️ Battleship Enterprise Application *(2024)*
-Java enterprise application with full CI/CD (GitHub Actions + Docker) and UML documentation.
+## Certifications
 
-`Java` `Docker` `GitHub Actions`
-
----
-
-## 💼 Experience
-
-**AI Engineer** — *Machine Learning Reply* `Set 2026 – present`
-Building scalable GenAI solutions, RAG pipelines, and LLMOps infrastructure for enterprise clients.
-
-**Cloud Engineer** — *Nimbus Reply* `Apr 2025 – Set 2026`
-Cloud automation (Python + Morpheus API), DevSecOps pipelines, multi-cloud workload optimization, legacy-to-cloud-native migration strategy.
-
-**Graduate Research Intern** — *Università degli Studi di Bari* `Jul – Oct 2024`
-Computer Vision research for FER on social robots. Algorithmic bias analysis, data augmentation, deep learning optimization in uncontrolled environments.
-
----
-
-## 🏆 Credentials
-
-| Credential | Issuer | Year |
-|---|---|---|
-| 🎓 Short Master – Generative AI | Università degli Studi di Bari | 2026 ✅ |
-| ☁️ Google Cloud Digital Leader | Google Cloud | 2025–2028 |
-| ☁️ Digital Transformation with Google Cloud | Google Cloud Skills Boost | 2025 |
-| ☁️ AWS Educate – Introduction to Cloud 101 | AWS | 2025 |
-| 🎓 MSc Computer Science – AI Curriculum | Università degli Studi di Bari | in corso |
-
----
-
-## 📊 GitHub Stats
-
-<!-- Temporarily hidden due to API issues
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=NicolaM99&theme=github-dark&hide_border=true" alt="GitHub Streak"/>
-</p>
--->
-<!-- Temporarily hidden due to API issues
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=NicolaM99&theme=github-compact&hide_border=true" alt="Contribution Graph"/>
-</p>
--->
-
----
-
-## 📫 Get in touch
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/nicola-mastromarino-3a3b74189">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  &nbsp;
-  <a href="mailto:nickmastromarino54@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  &nbsp;
-  <a href="https://nicolam99.github.io/">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=google-chrome&logoColor=white"/>
-  </a>
-</p>
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=NicolaM99&color=blueviolet&style=for-the-badge"/>
-</p>
-
-
+- **Google Cloud Partner Specialist** — Gemini Enterprise Agent Development *(2026–2027)*
+- **Google Cloud Partner Specialist** — Gemini Enterprise Deployment *(2026–2027)*
+- **Google Cloud Certified** — Cloud Digital Leader *(2025–2028)*
