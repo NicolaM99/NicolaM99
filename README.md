@@ -29,6 +29,7 @@ AI Engineer at **Machine Learning Reply**, previously Cloud Engineer at **Nimbus
 | [**Rover Project**](https://github.com/NicolaM99/rover-project) | Robotics · Embedded Python | Modular autonomous rover control software featuring hardware abstraction protocols, fail-safe motor/e-stop controls, validated Flask API, and headless Python 3.12 CI (`PHYSICAL HARDWARE VALIDATION — NOT RUN`). |
 | [**Facial Expression Recognition**](https://github.com/NicolaM99/Facial-Expression-Recognition-for-Social-Robot-Interaction) | Computer Vision · HRI | Undergraduate thesis archive evaluating Residual Masking Networks on AffectNet (`57.2%` 7-class accuracy, $\kappa = 0.501$) alongside a systematic PICO/SPIDER literature review for social robotics. |
 | [**Engineering Portfolio**](https://github.com/NicolaM99/NicolaM99.github.io) | Web · GitHub Pages | Source repository for [nicolam99.github.io](https://nicolam99.github.io/), featuring interactive architecture blueprints, project documentation, and machine-readable metadata ([`llms.txt`](https://nicolam99.github.io/llms.txt)). |
+| [**L'Arte di Rallentare**](https://github.com/NicolaM99/artedirallentare) | Static Web · Security & A11y | Official bilingual website ([www.artedirallentare.it](https://www.artedirallentare.it/)) built with zero-framework HTML5/CSS3/vanilla JS, WCAG 2.1 AA accessibility, strict CSP edge headers, and Playwright CI quality gates. |
 
 ---
 
