@@ -4,7 +4,7 @@
 
 **AI Engineer | Applied AI & Cloud Systems**
 
-AI Engineer at **Machine Learning Reply**, previously Cloud Consultant at **Nimbus Reply**. I design and build applied AI systems and cloud-native architectures, combining retrieval-grounded generation, agentic tooling, and infrastructure security.
+AI Engineer at **Machine Learning Reply**, previously Cloud Engineer at **Nimbus Reply**. I design and build applied AI systems and cloud-native architectures, combining retrieval-grounded generation, agentic tooling, and infrastructure security.
 
 [Portfolio](https://nicolam99.github.io/) · [LinkedIn](https://www.linkedin.com/in/nicola-mastromarino-3a3b74189/) · [Email](mailto:nickmastromarino54@gmail.com)
 
