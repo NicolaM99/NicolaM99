@@ -35,7 +35,7 @@ AI Engineer at **Machine Learning Reply**, previously Cloud Engineer at **Nimbus
 ## Experience & Education
 
 - **AI Engineer** — *Machine Learning Reply* (`Sep 2026 – Present`): Enterprise GenAI platforms, LLM document agents, and deployment governance.
-- **Cloud Consultant** — *Nimbus Reply* (`Apr 2025 – Sep 2026`): Multi-cloud Python automation (Morpheus API), cross-platform data reconciliation, RBAC/secret auditing, and DevSecOps CI/CD pipelines.
+- **Cloud Engineer** — *Nimbus Reply* (`Apr 2025 – Sep 2026`): Multi-cloud Python automation (Morpheus API), cross-platform data reconciliation, RBAC/secret auditing, and DevSecOps CI/CD pipelines.
 - **Education** — *University of Bari Aldo Moro*:
   - MSc in Computer Science — Artificial Intelligence curriculum *(in progress)*
   - Short Master in Generative AI *(2025–2026)*
